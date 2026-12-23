@@ -1,0 +1,14 @@
+{
+  "sum_of_limits": {
+    "coverage": 0.916,
+    "relative_width": 0.175
+  },
+  "independent": {
+    "coverage": 0.225,
+    "relative_width": 0.029
+  },
+  "joint": {
+    "coverage": 0.858,
+    "relative_width": 0.147
+  }
+}
